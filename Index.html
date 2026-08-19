@@ -1,0 +1,2115 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>چرخه زندگی کرم ابریشم</title>
+
+<style>
+/* =========================================================
+   RESET
+========================================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    font-family:
+        Tahoma,
+        Arial,
+        sans-serif;
+
+    color:#f4f7f3;
+
+    background:#07110d;
+
+    overflow-x:hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND
+========================================================= */
+
+.background{
+    position:fixed;
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-10;
+
+    background:
+        radial-gradient(
+            circle at 15% 15%,
+            rgba(79,150,93,.25),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 85% 75%,
+            rgba(24,119,91,.20),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            135deg,
+            #06100c,
+            #0a1812 50%,
+            #07110d
+        );
+}
+
+.grid{
+    position:absolute;
+    inset:0;
+
+    opacity:.08;
+
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,.25) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.25) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        60px 60px;
+
+    mask-image:
+        linear-gradient(
+            to bottom,
+            black,
+            transparent 90%
+        );
+}
+
+.glow{
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    opacity:.18;
+
+    animation:
+        floating 12s ease-in-out infinite alternate;
+}
+
+.glow.one{
+    background:#51a866;
+
+    top:-220px;
+    right:-150px;
+}
+
+.glow.two{
+    background:#159c79;
+
+    bottom:-250px;
+    left:-170px;
+
+    animation-delay:-5s;
+}
+
+@keyframes floating{
+
+    from{
+        transform:
+            translate3d(0,0,0)
+            scale(1);
+    }
+
+    to{
+        transform:
+            translate3d(-50px,60px,0)
+            scale(1.15);
+    }
+}
+
+
+/* =========================================================
+   APP
+========================================================= */
+
+.app{
+    width:min(1180px,92%);
+
+    margin:auto;
+
+    padding:
+        25px 0 80px;
+}
+
+
+/* =========================================================
+   NAV
+========================================================= */
+
+.nav{
+    height:68px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:
+        0 20px;
+
+    border:
+        1px solid rgba(255,255,255,.09);
+
+    border-radius:20px;
+
+    background:
+        rgba(255,255,255,.045);
+
+    backdrop-filter:
+        blur(20px);
+
+    box-shadow:
+        0 15px 50px rgba(0,0,0,.18);
+}
+
+.logo{
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-weight:900;
+}
+
+.logo-icon{
+    width:38px;
+    height:38px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #69c978,
+            #2b8d5d
+        );
+
+    box-shadow:
+        0 8px 25px rgba(70,180,100,.25);
+}
+
+.nav-label{
+    color:#b7c5bc;
+
+    font-size:13px;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero{
+    min-height:
+        calc(100vh - 100px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:
+        70px 0;
+}
+
+.eyebrow{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:9px;
+
+    padding:
+        9px 16px;
+
+    border:
+        1px solid rgba(120,210,135,.2);
+
+    border-radius:100px;
+
+    background:
+        rgba(80,170,100,.08);
+
+    color:#8bd898;
+
+    font-size:12px;
+
+    font-weight:800;
+
+    animation:
+        fadeUp .8s both;
+}
+
+.status-dot{
+    width:7px;
+    height:7px;
+
+    border-radius:50%;
+
+    background:#72d77e;
+
+    box-shadow:
+        0 0 15px #72d77e;
+}
+
+.hero h1{
+    max-width:900px;
+
+    margin:
+        25px auto 18px;
+
+    font-size:
+        clamp(
+            42px,
+            8vw,
+            86px
+        );
+
+    line-height:1.08;
+
+    letter-spacing:-3px;
+
+    font-weight:1000;
+
+    background:
+        linear-gradient(
+            110deg,
+            #ffffff,
+            #cfe9d4,
+            #73d18a
+        );
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+    animation:
+        fadeUp .9s .1s both;
+}
+
+.hero p{
+    max-width:650px;
+
+    color:#91a39a;
+
+    font-size:
+        clamp(14px,2vw,17px);
+
+    line-height:2;
+
+    animation:
+        fadeUp .9s .2s both;
+}
+
+.hero-actions{
+    display:flex;
+
+    gap:12px;
+
+    margin-top:30px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    animation:
+        fadeUp .9s .3s both;
+}
+
+.btn{
+    border:0;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    font-family:inherit;
+
+    padding:
+        14px 22px;
+
+    border-radius:15px;
+
+    font-size:14px;
+
+    font-weight:800;
+
+    transition:.3s;
+}
+
+.btn-primary{
+    color:#07110d;
+
+    background:
+        linear-gradient(
+            135deg,
+            #91e69a,
+            #50bf76
+        );
+
+    box-shadow:
+        0 12px 35px rgba(70,190,100,.2);
+}
+
+.btn-primary:hover{
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 18px 45px rgba(70,190,100,.32);
+}
+
+.btn-secondary{
+    color:#d7e3da;
+
+    background:
+        rgba(255,255,255,.055);
+
+    border:
+        1px solid rgba(255,255,255,.1);
+}
+
+.btn-secondary:hover{
+    background:
+        rgba(255,255,255,.09);
+}
+
+
+/* =========================================================
+   SCROLL INDICATOR
+========================================================= */
+
+.scroll{
+    margin-top:65px;
+
+    color:#6f8177;
+
+    font-size:11px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    align-items:center;
+
+    animation:
+        bounce 2s infinite;
+}
+
+.scroll-line{
+    width:1px;
+    height:38px;
+
+    background:
+        linear-gradient(
+            #78cf87,
+            transparent
+        );
+}
+
+@keyframes bounce{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(8px);
+    }
+}
+
+
+/* =========================================================
+   SECTION HEADER
+========================================================= */
+
+.section-header{
+    text-align:center;
+
+    margin:
+        20px auto 65px;
+}
+
+.section-number{
+    color:#70d182;
+
+    font-size:11px;
+
+    font-weight:900;
+
+    letter-spacing:3px;
+}
+
+.section-header h2{
+    margin-top:10px;
+
+    font-size:
+        clamp(28px,5vw,45px);
+
+    letter-spacing:-1px;
+}
+
+.section-header p{
+    margin-top:10px;
+
+    color:#7e9186;
+
+    font-size:14px;
+}
+
+
+/* =========================================================
+   TIMELINE
+========================================================= */
+
+.timeline{
+    position:relative;
+
+    padding:
+        10px 0 30px;
+}
+
+
+/* center line */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    left:50%;
+
+    width:2px;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        linear-gradient(
+            to bottom,
+            transparent,
+            #3e8e54 8%,
+            #3e8e54 92%,
+            transparent
+        );
+
+    box-shadow:
+        0 0 25px rgba(70,180,90,.2);
+}
+
+
+/* =========================================================
+   TIMELINE ITEM
+========================================================= */
+
+.timeline-item{
+
+    position:relative;
+
+    width:50%;
+
+    padding:
+        20px 55px 70px;
+
+    opacity:0;
+
+    transform:
+        translateY(45px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.timeline-item.visible{
+
+    opacity:1;
+
+    transform:
+        translateY(0);
+}
+
+.timeline-item.left{
+    margin-left:0;
+
+    text-align:right;
+}
+
+.timeline-item.right{
+    margin-left:50%;
+
+    text-align:left;
+}
+
+
+/* =========================================================
+   NODE
+========================================================= */
+
+.node{
+
+    position:absolute;
+
+    top:40px;
+
+    width:20px;
+    height:20px;
+
+    border-radius:50%;
+
+    background:#07110d;
+
+    border:
+        3px solid #65c979;
+
+    box-shadow:
+        0 0 0 8px rgba(75,180,95,.08),
+        0 0 25px rgba(75,200,100,.35);
+
+    z-index:3;
+}
+
+.left .node{
+    right:-10px;
+}
+
+.right .node{
+    left:-10px;
+}
+
+
+/* =========================================================
+   STAGE CARD
+========================================================= */
+
+.stage-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border:
+        1px solid rgba(255,255,255,.09);
+
+    border-radius:27px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.075),
+            rgba(255,255,255,.025)
+        );
+
+    backdrop-filter:
+        blur(20px);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.2);
+
+    transition:
+        transform .35s,
+        border-color .35s,
+        box-shadow .35s;
+}
+
+.stage-card:hover{
+
+    transform:
+        translateY(-8px);
+
+    border-color:
+        rgba(120,210,135,.25);
+
+    box-shadow:
+        0 35px 90px rgba(0,0,0,.3);
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.image-wrap{
+
+    position:relative;
+
+    height:310px;
+
+    overflow:hidden;
+
+    background:#0d1b13;
+
+    cursor:zoom-in;
+}
+
+.image-wrap img{
+
+    width:100%;
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+
+    transition:
+        transform .7s ease;
+}
+
+.stage-card:hover
+.image-wrap img{
+
+    transform:
+        scale(1.06);
+}
+
+.image-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    padding:18px;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.65),
+            transparent 45%
+        );
+
+    pointer-events:none;
+}
+
+.zoom-label{
+
+    padding:
+        7px 10px;
+
+    border-radius:9px;
+
+    background:
+        rgba(0,0,0,.35);
+
+    backdrop-filter:
+        blur(8px);
+
+    color:#dce8df;
+
+    font-size:10px;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.content{
+    padding:25px;
+}
+
+.stage-top{
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+}
+
+.stage-tag{
+
+    color:#82d590;
+
+    font-size:11px;
+
+    font-weight:900;
+
+    letter-spacing:1px;
+}
+
+.stage-icon{
+
+    width:40px;
+    height:40px;
+
+    display:grid;
+
+    place-items:center;
+
+    border-radius:13px;
+
+    background:
+        rgba(105,205,120,.1);
+
+    border:
+        1px solid rgba(105,205,120,.15);
+
+    font-size:18px;
+}
+
+.content h3{
+
+    margin-top:13px;
+
+    font-size:28px;
+
+    font-weight:900;
+}
+
+.content p{
+
+    margin-top:12px;
+
+    color:#8fa198;
+
+    font-size:14px;
+
+    line-height:2.1;
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress-box{
+
+    margin-top:22px;
+
+    padding-top:18px;
+
+    border-top:
+        1px solid rgba(255,255,255,.07);
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    color:#64776b;
+
+    font-size:10px;
+
+    margin-bottom:8px;
+}
+
+.progress{
+
+    height:5px;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:
+        rgba(255,255,255,.07);
+}
+
+.progress span{
+
+    display:block;
+
+    height:100%;
+
+    border-radius:20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #4da963,
+            #8be295
+        );
+}
+
+
+/* =========================================================
+   FINAL CYCLE
+========================================================= */
+
+.cycle{
+
+    margin:
+        70px auto 0;
+
+    padding:
+        30px;
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    border-radius:27px;
+
+    background:
+        rgba(255,255,255,.035);
+
+    text-align:center;
+}
+
+.cycle-title{
+
+    color:#7ed58b;
+
+    font-size:11px;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+}
+
+.cycle-flow{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+}
+
+.cycle-step{
+
+    padding:
+        11px 15px;
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    border-radius:13px;
+
+    background:
+        rgba(255,255,255,.04);
+
+    color:#c8d4cc;
+
+    font-size:12px;
+
+    font-weight:700;
+}
+
+.arrow{
+    color:#65c979;
+}
+
+
+/* =========================================================
+   LIGHTBOX
+========================================================= */
+
+.lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:100;
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:25px;
+
+    background:
+        rgba(2,7,5,.88);
+
+    backdrop-filter:
+        blur(20px);
+}
+
+.lightbox.active{
+    display:flex;
+}
+
+.lightbox img{
+
+    max-width:
+        min(1000px,95vw);
+
+    max-height:
+        85vh;
+
+    object-fit:contain;
+
+    border-radius:18px;
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.6);
+
+    animation:
+        zoomIn .35s ease;
+}
+
+.close{
+
+    position:absolute;
+
+    top:22px;
+    right:25px;
+
+    width:45px;
+    height:45px;
+
+    border:0;
+
+    border-radius:50%;
+
+    background:
+        rgba(255,255,255,.1);
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+}
+
+@keyframes zoomIn{
+
+    from{
+        opacity:0;
+        transform:scale(.9);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    color:#5f7167;
+
+    font-size:11px;
+
+    line-height:2;
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:750px){
+
+    .app{
+        width:94%;
+    }
+
+    .nav{
+        height:58px;
+    }
+
+    .nav-label{
+        display:none;
+    }
+
+    .hero{
+        min-height:
+            calc(100vh - 80px);
+
+        padding:
+            45px 0;
+    }
+
+    .hero h1{
+        letter-spacing:-1.5px;
+    }
+
+    .timeline::before{
+        left:15px;
+
+        transform:none;
+    }
+
+    .timeline-item,
+    .timeline-item.right,
+    .timeline-item.left{
+
+        width:100%;
+
+        margin-left:0;
+
+        padding:
+            20px 0 50px 40px;
+
+        text-align:right;
+    }
+
+    .node,
+    .left .node,
+    .right .node{
+
+        left:5px;
+        right:auto;
+    }
+
+    .image-wrap{
+        height:245px;
+    }
+
+    .content{
+        padding:20px;
+    }
+
+    .content h3{
+        font-size:24px;
+    }
+
+    .cycle{
+        padding:22px 15px;
+    }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media(prefers-reduced-motion:reduce){
+
+    *,
+    *::before,
+    *::after{
+
+        animation-duration:.01ms !important;
+
+        animation-iteration-count:1 !important;
+
+        transition-duration:.01ms !important;
+
+        scroll-behavior:auto !important;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =======================================================
+     BACKGROUND
+======================================================= -->
+
+<div class="background">
+
+    <div class="grid"></div>
+
+    <div class="glow one"></div>
+
+    <div class="glow two"></div>
+
+</div>
+
+
+
+<div class="app">
+
+
+<!-- =======================================================
+     NAVIGATION
+======================================================= -->
+
+<nav class="nav">
+
+    <div class="logo">
+
+        <div class="logo-icon">
+            🦋
+        </div>
+
+        <span>
+            زیست‌نما
+        </span>
+
+    </div>
+
+    <div class="nav-label">
+        چرخه زندگی کرم ابریشم
+    </div>
+
+</nav>
+
+
+
+<!-- =======================================================
+     HERO
+======================================================= -->
+
+<section class="hero">
+
+    <div class="eyebrow">
+
+        <span class="status-dot"></span>
+
+        پروژه آموزشی علوم
+
+    </div>
+
+
+    <h1>
+        چرخه شگفت‌انگیز
+        <br>
+        کرم ابریشم
+    </h1>
+
+
+    <p>
+
+        از یک تخم کوچک تا حشره‌ای بالغ؛
+        چهار مرحله اصلی زندگی کرم ابریشم را
+        با تصاویر واقعی و توضیحات علمی ببینید.
+
+    </p>
+
+
+    <div class="hero-actions">
+
+        <a
+            href="#stages"
+            class="btn btn-primary">
+
+            مشاهده چرخه
+
+        </a>
+
+
+        <a
+            href="#about"
+            class="btn btn-secondary">
+
+            درباره این چرخه
+
+        </a>
+
+    </div>
+
+
+    <div class="scroll">
+
+        <span>
+            برای ادامه اسکرول کنید
+        </span>
+
+        <div class="scroll-line"></div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =======================================================
+     STAGES
+======================================================= -->
+
+<section id="stages">
+
+    <header class="section-header">
+
+        <div class="section-number">
+            01 / LIFE CYCLE
+        </div>
+
+        <h2>
+            چهار مرحله زندگی
+        </h2>
+
+        <p>
+            هر مرحله، بخش مهمی از دگردیسی کرم ابریشم است.
+        </p>
+
+    </header>
+
+
+
+    <div class="timeline">
+
+
+        <!-- =================================================
+             STAGE 1
+        ================================================== -->
+
+        <article class="timeline-item left">
+
+            <div class="node"></div>
+
+
+            <div class="stage-card">
+
+
+                <div
+                    class="image-wrap"
+                    data-image="egg">
+
+                    <img
+                        id="eggImage"
+                        alt="تخم کرم ابریشم"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span class="zoom-label">
+                            🔍 مشاهده تصویر
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content">
+
+                    <div class="stage-top">
+
+                        <span class="stage-tag">
+                            STAGE 01
+                        </span>
+
+                        <span class="stage-icon">
+                            🥚
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        تخم
+                    </h3>
+
+
+                    <p>
+
+                        چرخه زندگی کرم ابریشم با تخم آغاز می‌شود.
+                        تخم‌ها بسیار کوچک هستند و پس از طی شدن
+                        زمان مناسب، لارو از داخل آن خارج می‌شود.
+
+                    </p>
+
+
+                    <div class="progress-box">
+
+                        <div class="progress-info">
+
+                            <span>
+                                مرحله ۱ از ۴
+                            </span>
+
+                            <span>
+                                آغاز چرخه
+                            </span>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:25%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             STAGE 2
+        ================================================== -->
+
+        <article class="timeline-item right">
+
+            <div class="node"></div>
+
+
+            <div class="stage-card">
+
+
+                <div
+                    class="image-wrap"
+                    data-image="larva">
+
+                    <img
+                        id="larvaImage"
+                        alt="کرم ابریشم واقعی"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span class="zoom-label">
+                            🔍 مشاهده تصویر
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content">
+
+                    <div class="stage-top">
+
+                        <span class="stage-tag">
+                            STAGE 02
+                        </span>
+
+                        <span class="stage-icon">
+                            🐛
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        لارو؛ کرم ابریشم
+                    </h3>
+
+
+                    <p>
+
+                        پس از خروج از تخم، لارو شروع به خوردن
+                        برگ‌های توت می‌کند. در این دوره رشد بسیار
+                        سریع است و کرم چندین بار پوست‌اندازی می‌کند.
+
+                    </p>
+
+
+                    <div class="progress-box">
+
+                        <div class="progress-info">
+
+                            <span>
+                                مرحله ۲ از ۴
+                            </span>
+
+                            <span>
+                                رشد
+                            </span>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:50%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             STAGE 3
+        ================================================== -->
+
+        <article class="timeline-item left">
+
+            <div class="node"></div>
+
+
+            <div class="stage-card">
+
+
+                <div
+                    class="image-wrap"
+                    data-image="cocoon">
+
+                    <img
+                        id="cocoonImage"
+                        alt="پیله کرم ابریشم"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span class="zoom-label">
+                            🔍 مشاهده تصویر
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content">
+
+                    <div class="stage-top">
+
+                        <span class="stage-tag">
+                            STAGE 03
+                        </span>
+
+                        <span class="stage-icon">
+                            🥥
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        پیله و شفیره
+                    </h3>
+
+
+                    <p>
+
+                        وقتی لارو به رشد کامل رسید، رشته‌های بسیار
+                        ظریف ابریشم را ترشح می‌کند و به دور خودش
+                        می‌پیچد. درون پیله، مرحله شفیرگی آغاز می‌شود.
+
+                    </p>
+
+
+                    <div class="progress-box">
+
+                        <div class="progress-info">
+
+                            <span>
+                                مرحله ۳ از ۴
+                            </span>
+
+                            <span>
+                                دگردیسی
+                            </span>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:75%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =================================================
+             STAGE 4
+        ================================================== -->
+
+        <article class="timeline-item right">
+
+            <div class="node"></div>
+
+
+            <div class="stage-card">
+
+
+                <div
+                    class="image-wrap"
+                    data-image="adult">
+
+                    <img
+                        id="adultImage"
+                        alt="پروانه ابریشم بالغ"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span class="zoom-label">
+                            🔍 مشاهده تصویر
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="content">
+
+                    <div class="stage-top">
+
+                        <span class="stage-tag">
+                            STAGE 04
+                        </span>
+
+                        <span class="stage-icon">
+                            🦋
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        حشره بالغ
+                    </h3>
+
+
+                    <p>
+
+                        پس از پایان مرحله شفیرگی، حشره بالغ از پیله
+                        خارج می‌شود. سپس تولیدمثل می‌کند و ماده
+                        تخم‌های جدید می‌گذارد؛ در نتیجه چرخه دوباره
+                        از ابتدا آغاز می‌شود.
+
+                    </p>
+
+
+                    <div class="progress-box">
+
+                        <div class="progress-info">
+
+                            <span>
+                                مرحله ۴ از ۴
+                            </span>
+
+                            <span>
+                                بازگشت به آغاز
+                            </span>
+
+                        </div>
+
+                        <div class="progress">
+                            <span style="width:100%"></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         CYCLE
+    ====================================================== -->
+
+    <div class="cycle" id="about">
+
+        <div class="cycle-title">
+            THE COMPLETE CYCLE
+        </div>
+
+
+        <div class="cycle-flow">
+
+            <div class="cycle-step">
+                🥚 تخم
+            </div>
+
+            <span class="arrow">←</span>
+
+            <div class="cycle-step">
+                🐛 لارو
+            </div>
+
+            <span class="arrow">←</span>
+
+            <div class="cycle-step">
+                🥥 پیله
+            </div>
+
+            <span class="arrow">←</span>
+
+            <div class="cycle-step">
+                🦋 حشره بالغ
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer>
+
+    پروژه آموزشی — چرخه زندگی کرم ابریشم
+
+    <br>
+
+    تصاویر اصلی از منابع عمومی وب بارگذاری می‌شوند.
+
+</footer>
+
+
+</div>
+
+
+
+<!-- =======================================================
+     LIGHTBOX
+======================================================= -->
+
+<div
+    class="lightbox"
+    id="lightbox">
+
+    <button
+        class="close"
+        id="closeLightbox">
+
+        ×
+
+    </button>
+
+
+    <img
+        id="lightboxImage"
+        alt=""
+    >
+
+</div>
+
+
+
+<script>
+
+/* =========================================================
+   REAL IMAGE SOURCES
+
+   چند منبع برای هر مرحله قرار داده شده تا اگر یکی
+   در دسترس نبود، منبع بعدی امتحان شود.
+========================================================= */
+
+const sources = {
+
+    egg: [
+
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Silk_worm_Egg_Wellcome_L0033933.jpg/1280px-Silk_worm_Egg_Wellcome_L0033933.jpg",
+
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/202206%20Silkworm%20dormant%20eggs.svg"
+
+    ],
+
+
+    larva: [
+
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/4thInstarLarvae3500px.jpg/1280px-4thInstarLarvae3500px.jpg",
+
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Silk%20Worm%202.jpg"
+
+    ],
+
+
+    cocoon: [
+
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Cocoon_-_Bombyx_mori_-_Kolkata_2013-06-04_8544.JPG/1280px-Cocoon_-_Bombyx_mori_-_Kolkata_2013-06-04_8544.JPG",
+
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/20191211%20silk%20cocoons.jpg"
+
+    ],
+
+
+    adult: [
+
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/CSIRO_ScienceImage_10746_An_adult_silkworm_moth.jpg/1280px-CSIRO_ScienceImage_10746_An_adult_silkworm_moth.jpg",
+
+        "https://commons.wikimedia.org/wiki/Special:Redirect/file/Silk%20worm%20adult01.JPG"
+
+    ]
+
+};
+
+
+/* =========================================================
+   FALLBACK
+========================================================= */
+
+function fallbackSVG(title){
+
+    const svg = `
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         width="1200"
+         height="800">
+
+        <defs>
+
+            <linearGradient
+                id="bg"
+                x1="0"
+                y1="0"
+                x2="1"
+                y2="1">
+
+                <stop
+                    stop-color="#112219"/>
+
+                <stop
+                    offset="1"
+                    stop-color="#294d35"/>
+
+            </linearGradient>
+
+        </defs>
+
+
+        <rect
+            width="1200"
+            height="800"
+            fill="url(#bg)"/>
+
+
+        <circle
+            cx="600"
+            cy="350"
+            r="170"
+            fill="#6fb67b"
+            opacity=".12"/>
+
+
+        <text
+            x="600"
+            y="350"
+            text-anchor="middle"
+            font-family="Arial"
+            font-size="110">
+
+            🦋
+
+        </text>
+
+
+        <text
+            x="600"
+            y="520"
+            text-anchor="middle"
+            font-family="Arial"
+            font-size="42"
+            font-weight="bold"
+            fill="#d9efdc">
+
+            ${title}
+
+        </text>
+
+    </svg>
+    `;
+
+    return "data:image/svg+xml;charset=UTF-8," +
+        encodeURIComponent(svg);
+}
+
+
+/* =========================================================
+   IMAGE LOADER
+========================================================= */
+
+function loadImage(id,list,title){
+
+    const img =
+        document.getElementById(id);
+
+    let index=0;
+
+
+    function tryNext(){
+
+        if(index < list.length){
+
+            img.src =
+                list[index];
+
+            index++;
+
+        }else{
+
+            img.src =
+                fallbackSVG(title);
+        }
+
+    }
+
+
+    img.addEventListener(
+        "error",
+        function(){
+
+            setTimeout(
+                tryNext,
+                80
+            );
+
+        }
+    );
+
+
+    tryNext();
+}
+
+
+loadImage(
+    "eggImage",
+    sources.egg,
+    "تخم کرم ابریشم"
+);
+
+loadImage(
+    "larvaImage",
+    sources.larva,
+    "کرم ابریشم"
+);
+
+loadImage(
+    "cocoonImage",
+    sources.cocoon,
+    "پیله و شفیره"
+);
+
+loadImage(
+    "adultImage",
+    sources.adult,
+    "حشره بالغ"
+);
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const items =
+    document.querySelectorAll(
+        ".timeline-item"
+    );
+
+
+const observer =
+    new IntersectionObserver(
+
+        entries => {
+
+            entries.forEach(
+                entry => {
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry.target
+                            .classList
+                            .add("visible");
+
+                    }
+
+                }
+            );
+
+        },
+
+        {
+            threshold:.15
+        }
+
+    );
+
+
+items.forEach(
+    item =>
+        observer.observe(item)
+);
+
+
+/* =========================================================
+   LIGHTBOX
+========================================================= */
+
+const lightbox =
+    document.getElementById(
+        "lightbox"
+    );
+
+const lightboxImage =
+    document.getElementById(
+        "lightboxImage"
+    );
+
+const closeButton =
+    document.getElementById(
+        "closeLightbox"
+    );
+
+
+document
+    .querySelectorAll(".image-wrap")
+    .forEach(
+        wrapper => {
+
+            wrapper.addEventListener(
+                "click",
+                () => {
+
+                    const image =
+                        wrapper.querySelector(
+                            "img"
+                        );
+
+                    lightboxImage.src =
+                        image.src;
+
+                    lightboxImage.alt =
+                        image.alt;
+
+                    lightbox.classList
+                        .add("active");
+
+                    document.body.style
+                        .overflow="hidden";
+
+                }
+            );
+
+        }
+    );
+
+
+function closeLightbox(){
+
+    lightbox.classList
+        .remove("active");
+
+    document.body.style
+        .overflow="";
+
+}
+
+
+closeButton.addEventListener(
+    "click",
+    closeLightbox
+);
+
+
+lightbox.addEventListener(
+    "click",
+    event => {
+
+        if(
+            event.target === lightbox
+        ){
+
+            closeLightbox();
+
+        }
+
+    }
+);
+
+
+document.addEventListener(
+    "keydown",
+    event => {
+
+        if(
+            event.key === "Escape"
+        ){
+
+            closeLightbox();
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>
